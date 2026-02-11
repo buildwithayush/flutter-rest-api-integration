@@ -1,4 +1,5 @@
-import 'package:api_connect/screens/home_screen.dart';
+
+import 'package:api_connect/screens/home_screen1.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -14,7 +15,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
       theme: ThemeData(),
-      home: const HomeScreen(),
+      home: const HomeScreen1(),
     );
   }
 }
